@@ -1,3 +1,2 @@
-# TDS 2026 Sep GA6 Submission
-
-This repository contains the submitted works for TDS GA6.
+# TDS GA6 Submission
+Repository for TDS GA6 submission.
