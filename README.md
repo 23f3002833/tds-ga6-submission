@@ -1,2 +1,3 @@
 # TDS GA6 Submission
-Repository for TDS GA6 submission.
+
+Repo for TDS GA6 questions and code.
